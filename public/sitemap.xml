@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <!-- Página de Inicio (Home) -->
+    <url>
+        <loc>https://artesano.angelpaka.com</loc>
+        <lastmod>2026-11-27T12:19:26+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Catálogo General de Obras y Regalos Artesanales -->
+    <url>
+        <loc>https://artesano.angelpaka.com/catalogo</loc>
+        <lastmod>2026-11-27T12:19:26+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Personalizador de Regalo Andino (LovitGo Flow) -->
+    <url>
+        <loc>https://artesano.angelpaka.com/personalizar</loc>
+        <lastmod>2026-11-27T12:19:26+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Directorio Oficial de Talleres y Maestros Artesanos -->
+    <url>
+        <loc>https://artesano.angelpaka.com/talleres</loc>
+        <lastmod>2026-11-27T12:19:26+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
+
+    <!-- Rastreador de Pedidos en Vivo con Radar GPS -->
+    <url>
+        <loc>https://artesano.angelpaka.com/seguimiento</loc>
+        <lastmod>2026-11-27T12:19:26+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Obras Artesanales Individuales y Certificadas -->
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/1</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Café Gourmet Geisha de Altura La Convención (250g)</image:title>
+                    <image:caption>Café Gourmet Geisha de Altura La Convención (250g)</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/2</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Caja de Chocolates Finos de Cacao Chuncho 70% con Sal de Maras</image:title>
+                    <image:caption>Caja de Chocolates Finos de Cacao Chuncho 70% con Sal de Maras</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/3</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Camino de Mesa Telar Andino Valle Sagrado</image:title>
+                    <image:caption>Camino de Mesa Telar Andino Valle Sagrado</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/4</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Collar Chakana Cósmica en Plata 950 y Crisocola</image:title>
+                    <image:caption>Collar Chakana Cósmica en Plata 950 y Crisocola</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/5</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Aretes Filigrana Sol de San Blas en Plata 950</image:title>
+                    <image:caption>Aretes Filigrana Sol de San Blas en Plata 950</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/6</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Cáliz Virreinal Repujado estilo Barroco Cusqueño</image:title>
+                    <image:caption>Cáliz Virreinal Repujado estilo Barroco Cusqueño</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/7</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Poncho Andino Ceremonial en Lana 100% Baby Alpaca</image:title>
+                    <image:caption>Poncho Andino Ceremonial en Lana 100% Baby Alpaca</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/8</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Chalina Clásica Extra Suave en Baby Alpaca Natural</image:title>
+                    <image:caption>Chalina Clásica Extra Suave en Baby Alpaca Natural</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/9</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Cojín Étnico Pallay Chinchero con Flecos</image:title>
+                    <image:caption>Cojín Étnico Pallay Chinchero con Flecos</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/10</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Torito de Pucará Ceremonial Policromado en Arcilla</image:title>
+                    <image:caption>Torito de Pucará Ceremonial Policromado en Arcilla</image:caption>
+                </image:image>
+                    </url>
+            <url>
+            <loc>https://artesano.angelpaka.com/catalogo/11</loc>
+            <lastmod>2026-11-27T12:19:25+00:00</lastmod>
+            <changefreq>weekly</changefreq>
+            <priority>0.8</priority>
+                            <image:image>
+                    <image:loc>https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&amp;fit=crop&amp;w=800&amp;q=80</image:loc>
+                    <image:title>Arcángel Arcabucero Cusqueño con Pan de Oro</image:title>
+                    <image:caption>Arcángel Arcabucero Cusqueño con Pan de Oro</image:caption>
+                </image:image>
+                    </url>
+    </urlset>
